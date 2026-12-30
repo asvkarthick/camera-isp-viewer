@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A lens over a 2x2 RGGB Bayer cell -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#E5534B" android:pathData="M30,30h23v23h-23z" />
+    <path android:fillColor="#3FCF8E" android:pathData="M55,30h23v23h-23z" />
+    <path android:fillColor="#3FCF8E" android:pathData="M30,55h23v23h-23z" />
+    <path android:fillColor="#3FA7FF" android:pathData="M55,55h23v23h-23z" />
+    <path android:fillColor="#0F1216" android:pathData="M54,39a15,15 0,1 0,0.01 0z" />
+    <path android:fillColor="#E6E9EE" android:pathData="M54,45a9,9 0,1 0,0.01 0z" />
+</vector>

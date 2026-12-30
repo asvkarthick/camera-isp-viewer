@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Camera ISP</string>
+    <string name="start">Start camera</string>
+    <string name="stop">Stop</string>
+    <string name="snapshot">Snapshot</string>
+    <string name="rescan">Re-scan</string>
+    <string name="camera">Camera</string>
+    <string name="resolution">Resolution</string>
+    <string name="frame_rate">Frame rate</string>
+    <string name="gpu_filter">GPU filter</string>
+    <string name="cpu_analysis">CPU analysis</string>
+    <string name="full_fov">Full sensor field of view only</string>
+    <string name="mirror">Mirror preview</string>
+    <string name="live_stats">Live stats</string>
+    <string name="capabilities">Capabilities</string>
+    <string name="none">None</string>
+    <string name="auto">Auto</string>
+    <string name="status_idle">Tap \u201cStart camera\u201d and allow camera access.</string>
+    <string name="preview_description">Live camera preview</string>
+</resources>

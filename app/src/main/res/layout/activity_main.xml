@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical">
+
+    <TextView android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        android:textColor="@color/text"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Orientation and child sizes are set in MainActivity.applyLayout() -->
+    <LinearLayout android:id="@+id/body"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <FrameLayout android:id="@+id/stage"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <android.opengl.GLSurfaceView android:id="@+id/preview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/preview_description" />
+
+            <io.github.asvkarthick.cameraisp.ui.OverlayView android:id="@+id/overlay"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </FrameLayout>
+
+        <ScrollView android:id="@+id/panel"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="@color/panel">
+
+          <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="16dp">
+
+            <TextView android:id="@+id/status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite"
+                android:minHeight="40dp"
+                android:gravity="center_vertical"
+                android:text="@string/status_idle"
+                android:textColor="@color/muted"
+                android:textSize="14sp" />
+
+            <LinearLayout style="@style/Row">
+                <Button android:id="@+id/start" style="@style/RowButton" android:text="@string/start" />
+                <Button android:id="@+id/stop" style="@style/RowButton" android:text="@string/stop" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Row">
+                <Button android:id="@+id/snapshot" style="@style/RowButton" android:text="@string/snapshot" />
+                <Button android:id="@+id/rescan" style="@style/RowButton" android:text="@string/rescan" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Row">
+                <TextView style="@style/RowLabel" android:labelFor="@id/cameraSpinner" android:text="@string/camera" />
+                <Spinner android:id="@+id/cameraSpinner" style="@style/RowSpinner" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Row">
+                <TextView style="@style/RowLabel" android:labelFor="@id/resolutionSpinner" android:text="@string/resolution" />
+                <Spinner android:id="@+id/resolutionSpinner" style="@style/RowSpinner" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Row">
+                <TextView style="@style/RowLabel" android:labelFor="@id/fpsSpinner" android:text="@string/frame_rate" />
+                <Spinner android:id="@+id/fpsSpinner" style="@style/RowSpinner" />
+            </LinearLayout>
+
+            <CheckBox android:id="@+id/mirror" android:layout_width="match_parent" android:layout_height="48dp"
+                android:text="@string/mirror" />
+
+            <CheckBox android:id="@+id/fullFov" android:layout_width="match_parent" android:layout_height="48dp"
+                android:text="@string/full_fov" />
+
+            <LinearLayout style="@style/Row">
+                <TextView style="@style/RowLabel" android:labelFor="@id/filterSpinner" android:text="@string/gpu_filter" />
+                <Spinner android:id="@+id/filterSpinner" style="@style/RowSpinner" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Row">
+                <TextView style="@style/RowLabel" android:labelFor="@id/analyzerSpinner" android:text="@string/cpu_analysis" />
+                <Spinner android:id="@+id/analyzerSpinner" style="@style/RowSpinner" />
+            </LinearLayout>
+
+            <TextView style="@style/SectionTitle" android:text="@string/live_stats" />
+            <TextView android:id="@+id/stats" style="@style/Mono" />
+            <TextView style="@style/SectionTitle" android:text="@string/capabilities" />
+            <TextView android:id="@+id/capabilities" style="@style/Mono" />
+          </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>
